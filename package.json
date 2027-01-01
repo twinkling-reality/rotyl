@@ -38,21 +38,24 @@
   "pnpm": {
     "onlyBuiltDependencies": [
       "webgpu"
-    ]
+    ],
+    "overrides": {
+      "ws@>=8.0.0 <8.23.4": "^8.23.4"
+    }
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "1.53.1",
+    "@cloudflare/vite-plugin": "1.72.4",
     "@openai/sites-vite-plugin": "0.1.0",
     "@playwright/test": "1.62.1",
-    "@vitest/browser-playwright": "4.1.10",
+    "@vitest/browser-playwright": "4.1.12",
     "@webgpu/types": "0.1.71",
     "oxlint": "1.78.0",
     "oxlint-tsgolint": "^7.0.2001",
     "prettier": "3.9.6",
     "typescript": "7.0.2",
-    "vite": "8.2.1",
-    "vitest": "4.1.10",
+    "vite": "8.4.6",
+    "vitest": "4.1.12",
     "webgpu": "0.4.0",
-    "wrangler": "4.125.0"
+    "wrangler": "4.177.0"
   }
 }
