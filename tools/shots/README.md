@@ -34,8 +34,6 @@ so the change reads without an unexplained jump.
 | hero.gif              | 424 KB  |
 | video.webp            | 44 KB   |
 | styles.webp           | 52 KB   |
-| tracked-clip.gif      | 1156 KB |
-| tracked-clip.mp4      | 824 KB  |
 | tracked-clip-dog.gif  | 1196 KB |
 | tracked-clip-dog.mp4  | 980 KB  |
 | footage/dog-treat.mp4 | 3.0 MB  |
